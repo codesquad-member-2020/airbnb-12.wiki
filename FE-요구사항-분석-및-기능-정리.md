@@ -111,8 +111,8 @@
 [
   {
     itemID (해당 카드 아이디) : 1,
-    thumbnailImages (썸네일 이미지 리스트) : [이미지 배열,이미지 배열, 이미지 배열],
-    hostInfo (호스트 정보&라벨) : [슈퍼호스트, PLUS],
+    thumbnailImages (썸네일 이미지 리스트) : ["이미지 배열","이미지 배열", "이미지 배열"], 
+    hostInfo (호스트 정보&라벨) : ["슈퍼호스트", "PLUS"],
     grade (평점) : "4.89",
     title (제목) : "CHARMING HOUSE Seaside & 블라블라",
 		description (간략설명) : "방갈로 전체 · 침대 2개",
@@ -190,7 +190,17 @@
 
 `GET: URL/{itemID}`
 
-
+```
+{
+	itemID: 1, (int)
+	grade(평점): "4.95", (string)
+	숙소가격(세일가가있으면 세일가 출력) : "99,000", (string)
+	청소비: "34,000", (string)
+	서비스 수수료: "40,000", (string)
+	숙박세외 수수료: "61,000" (string)
+	합계 "140,000" (string)
+}
+```
 
 
 
