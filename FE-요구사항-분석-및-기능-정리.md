@@ -115,7 +115,7 @@
     hostInfo (호스트 정보&라벨) : ["슈퍼호스트", "PLUS"],
     grade (평점) : "4.89",
     title (제목) : "CHARMING HOUSE Seaside & 블라블라",
-		description (간략설명) : "방갈로 전체 · 침대 2개",
+    description (간략설명) : "방갈로 전체 · 침대 2개",
     originalPrice (기본가격) : "271,000",
     sailPrice (세일가격) : "239,000",
     totalPrice (총가격, 수수료 포함가격) : "350,000" 
@@ -126,7 +126,7 @@
     hostInfo (호스트 정보&라벨) : [슈퍼호스트, PLUS],
     grade (평점) : "4.89",
     title (제목) : "CHARMING HOUSE Seaside & 블라블라",
-		description (간략설명) : "개인실 · 침대 1개",
+    description (간략설명) : "개인실 · 침대 1개",
     originalPrice (기본가격) : "271,000",
     sailPrice (세일가격) : "239,000",
     totalPrice (총가격, 수수료 포함가격) : "350,000" 
@@ -137,7 +137,7 @@
     hostInfo (호스트 정보&라벨) : [슈퍼호스트, PLUS],
     grade (평점) : "4.89",
     title (제목) : "CHARMING HOUSE Seaside & 블라블라",
-		description (간략설명) : "미국",
+    description (간략설명) : "미국",
     originalPrice (기본가격) : "271,000",
     sailPrice (세일가격) : "239,000",
     totalPrice (총가격, 수수료 포함가격) : "350,000" 
@@ -146,6 +146,10 @@
 ```
 
 
+
+##### 모달 팝업 요청 방법
+
+> 모달팝업 - 달력 / 인원 / 요금 선택시 POST 요청 -> GET 요청, url에 쿼리로 담아서 한번에~?
 
 ##### 모달 팝업 - 달력 datapicker
 
